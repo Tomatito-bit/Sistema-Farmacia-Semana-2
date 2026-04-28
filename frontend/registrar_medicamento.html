@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+<meta charset="UTF-8">
+<title>Registrar Medicamento</title>
+
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+<style>
+
+body{
+font-family:Arial;
+background:#ecf0f1;
+margin:0;
+padding:20px;
+}
+
+.container{
+max-width:600px;
+margin:auto;
+background:white;
+padding:25px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+h2{
+color:#27ae60;
+text-align:center;
+}
+
+/* INPUTS */
+input{
+width:100%;
+padding:12px;
+margin:8px 0;
+border:1px solid #ccc;
+border-radius:6px;
+}
+
+/* BOTONES */
+button{
+width:100%;
+padding:12px;
+margin-top:10px;
+border:none;
+border-radius:6px;
+cursor:pointer;
+font-size:16px;
+}
+
+.btn-guardar{
+background:#27ae60;
+color:white;
+}
+
+.btn-auto{
+background:#3498db;
+color:white;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>💊 Registrar Medicamento</h2>
+
+<input id="codigo" placeholder="Código de barras (escáner o manual)">
+<button class="btn-auto" onclick="generarCodigo()">Generar código automático</button>
+
+<input id="nombre" placeholder="Nombre del medicamento">
+
+<input id="precio" type="number" placeholder="Precio">
+
+<input id="lote" placeholder="Lote">
+
+<input id="caducidad" type="date">
+
+<input id="cantidad" type="number" placeholder="Cantidad">
+
+<button class="btn-guardar" onclick="registrarMedicamento()">
+💾 Guardar medicamento
+</button>
+
+</div>
+
+<script src="js/sistema.js"></script>
+
+<script>
+
+// GENERAR CODIGO AUTOMATICO
+function generarCodigo(){
+
+let codigo = Date.now(); // tipo código de barras
+document.getElementById("codigo").value = codigo;
+
+Swal.fire("Código generado","","success");
+
+}
+
+</script>
+
+</body>
+</html>
