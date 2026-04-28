@@ -14,7 +14,7 @@ El sistema incluye funcionalidades como:
 
 ---
 
-## 🛠️ Tecnologías utilizadas
+## Tecnologías utilizadas
 
 * Frontend: HTML, CSS, JavaScript
 * Backend: Node.js con Express
